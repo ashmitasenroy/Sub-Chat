@@ -111,4 +111,4 @@ This event-driven approach is highly efficient and scalable, providing a truly m
 ## Assignment Submission
 
 -   **Name:** `Ashmita Sen Roy`
--   **Deployed:** ``
+-   **Deployed:** `https://subaichatt.netlify.app/`
