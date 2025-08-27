@@ -2,7 +2,7 @@
 
 A real-time, AI-powered chatbot application featuring secure authentication, a live chat interface, and a robust backend workflow. This project was developed for the Subspace Internship Assessment.
 
-**[▶️ View the Live Application](https://YOUR_NETLIFY_LINK_HERE)**
+**[▶️ View the Live Application](https://subaichatt.netlify.app/)**
 
 ---
 
