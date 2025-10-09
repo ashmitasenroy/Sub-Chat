@@ -6,7 +6,7 @@ A real-time, AI-powered chatbot application featuring secure authentication, a l
 
 ---
 
-## Core Features
+## Core FeatureS:
 
 -   **Secure User Authentication:** Full sign-up/sign-in flow with mandatory email verification, powered by Nhost Auth.
 -   **Real-Time Chat Interface:** A live, responsive chat UI where user and bot messages appear instantly without page reloads, built with **GraphQL Subscriptions**.
